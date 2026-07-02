@@ -1,0 +1,26 @@
+# 301 redirects for homepage duplicate variants — must come before the SPA catch-all
+
+# www to non-www
+https://www.roihuntecom.com/*   https://roihuntecom.com/:splat   301!
+
+# Myntra barcode page URL migration
+/myntra-barcode-number                  /how-to-get-myntra-barcode              301!
+
+# Walmart calculator URL migration
+/calculators/walmart-price-calculator   /calculators/walmart-seller-fee-calculator  301!
+
+# Blinkit calculator URL migration
+/calculators/blinkit-fee-calculator-india   /calculators/blinkit-seller-fee-calculator  301!
+
+# /home, /index, /index.html canonical redirect
+/home                           /                                301!
+/index                          /                                301!
+/index.html                     /                                301!
+
+# roihuntecom.com → ecomgrow.in cross-domain redirects
+/careers    https://ecomgrow.in/careers             301!
+/services/consulting    https://ecomgrow.in/services/consulting    301!
+/contact    https://ecomgrow.in/contact             301!
+
+# SPA catch-all — must be last
+/*    /index.html   200

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  sitemap-services.xml
+  Covers: service pages, industry vertical pages, revenue/growth framework
+  pages, and why-roi-hunt.
+  Auto-update: add a new <url> block whenever a new service or industry page
+  is added to App.tsx. Use changefreq="monthly" and priority 0.7–0.85.
+  Last updated: 2026-03-23
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- ======================================================
+       CORE SERVICES
+  ====================================================== -->
+  <url>
+    <loc>https://ecomgrow.in/services/profitability-audit</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://ecomgrow.in/services/roi-optimization</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://ecomgrow.in/services/marketplace-strategy</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://ecomgrow.in/services/fee-analysis</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ecomgrow.in/services/consulting</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ======================================================
+       INDUSTRY VERTICAL PAGES
+  ====================================================== -->
+  <url>
+    <loc>https://ecomgrow.in/industries/d2c-fashion-marketing</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://ecomgrow.in/industries/d2c-beauty-marketing</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://ecomgrow.in/industries/d2c-food-beverage-marketing</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://ecomgrow.in/industries/d2c-electronics-marketing</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://ecomgrow.in/industries/d2c-home-decor-marketing</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- ======================================================
+       GROWTH & FRAMEWORK PAGES
+  ====================================================== -->
+  <url>
+    <loc>https://ecomgrow.in/revenue-control-framework</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ecomgrow.in/why-roi-hunt</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>

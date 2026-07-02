@@ -1,0 +1,234 @@
+# ============================================================
+# robots.txt for ecomgrow.in
+# Ecommerce Growth Agency for D2C & Marketplace Brands
+# Last updated: June 2026
+# ============================================================
+
+
+# ============================================================
+# SECTION 1: CLOUDFLARE MANAGED BLOCK (DO NOT EDIT)
+# Auto-managed by Cloudflare — editing may cause overwrites
+# ============================================================
+
+# As a condition of accessing this website, you agree to abide by the following
+# content signals:
+# search=yes | ai-train=no | ai-input=no
+
+User-agent: *
+Content-Signal: search=yes,ai-train=no,ai-input=no
+Allow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: CloudflareBrowserRenderingCrawler
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+# END Cloudflare Managed Content
+
+
+# ============================================================
+# SECTION 2: AI SEARCH / CITATION BOTS — ALLOWED
+# These bots surface ecomgrow.in in AI-generated answers
+# (Perplexity, ChatGPT Search, Gemini, Claude) — allow for
+# citations and lead generation via AI search
+# ============================================================
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: PhindBot
+Allow: /
+
+
+# ============================================================
+# SECTION 3: AI TRAINING BOTS — BLOCKED
+# Prevent content from being used to train AI models
+# ============================================================
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: DeepSeekBot
+Disallow: /
+
+User-agent: AI2Bot
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+
+# ============================================================
+# SECTION 4: ALL SEARCH ENGINE CRAWLERS
+# ============================================================
+
+User-agent: *
+
+# --- Homepage ---
+Allow: /
+
+# --- Services ---
+Allow: /services/
+Allow: /services/profitability-audit
+Allow: /services/roi-optimization
+Allow: /services/marketplace-strategy
+Allow: /services/fee-analysis
+Allow: /services/consulting
+
+# --- Why EcomGrow ---
+Allow: /why-roi-hunt
+
+# --- Calculators Hub ---
+Allow: /calculators/
+Allow: /calculators/amazon-india-profit-calculator
+Allow: /calculators/flipkart-seller-fee-calculator
+Allow: /calculators/meesho-profit-calculator
+Allow: /calculators/amazon-fba-calculator
+Allow: /calculators/blinkit-seller-fee-calculator
+Allow: /calculators/etsy-fee-calculator
+Allow: /calculators/ebay-fee-calculator
+Allow: /calculators/walmart-seller-fee-calculator
+Allow: /calculators/alibaba-fees-calculator
+Allow: /calculators/gst-calculator-india
+Allow: /calculators/profit-margin-calculator
+Allow: /calculators/break-even-roas-calculator
+Allow: /calculators/amazon-acos-calculator
+Allow: /calculators/amazon-global-calculator
+
+# --- Amazon Global Calculators ---
+Allow: /amazon-profit-calculator/
+Allow: /amazon-profit-calculator/us
+Allow: /amazon-profit-calculator/uk
+Allow: /amazon-profit-calculator/india
+Allow: /amazon-profit-calculator/germany
+Allow: /amazon-profit-calculator/canada
+Allow: /amazon-profit-calculator/uae
+
+# --- Marketplace Comparison Tools ---
+Allow: /marketplace-comparison-tools/
+Allow: /marketplace-comparison-tools/amazon-vs-flipkart-profit-calculator
+Allow: /marketplace-comparison-tools/amazon-vs-meesho-profit-calculator
+Allow: /marketplace-comparison-tools/fba-vs-easy-ship-profit-calculator
+Allow: /marketplace-comparison-tools/marketplace-vs-d2c-profit-calculator
+
+# --- Quick Commerce ---
+Allow: /quick-commerce/
+Allow: /quick-commerce/blinkit
+Allow: /quick-commerce/zepto
+Allow: /quick-commerce/swiggy-instamart
+Allow: /quick-commerce/flipkart-minutes
+Allow: /quick-commerce/amazon-now
+Allow: /quick-commerce/jiomart
+
+# --- Guides ---
+Allow: /guides/
+Allow: /guide/amazon-fba-fees-and-profit-guide
+Allow: /guide/amazon-listing-optimization-guide
+Allow: /guide/how-to-reduce-acos-amazon
+Allow: /guide/amazon-tacos-explained
+Allow: /guides/blinkit-onboarding-agency
+Allow: /guides/zepto-onboarding-guide
+
+# --- Blog ---
+Allow: /blog/
+Allow: /blog/amazon-fba-fees-india-complete-guide
+Allow: /blog/amazon-ppc-strategy-india-2026
+Allow: /blog/amazon-asin-number
+Allow: /blog/how-to-calculate-amazon-profit-margin-india
+Allow: /blog/d2c-brand-profitability-india-guide
+Allow: /blog/flipkart-seller-fee-guide-2026
+
+# --- Case Studies & Portfolio ---
+Allow: /case-studies/
+Allow: /portfolio/
+
+# --- Core Pages ---
+Allow: /clients/
+Allow: /about/
+Allow: /contact/
+Allow: /faq/
+
+# --- Marketplace Hub ---
+Allow: /marketplace/
+
+# --- Myntra Pages ---
+Allow: /how-to-get-myntra-barcode
+Allow: /where-is-barcode-number-on-myntra-product
+Allow: /myntra-product-code-vs-barcode-number
+Allow: /common-myntra-return-barcode-mistakes
+Allow: /myntra-return-tag-missing-what-to-do
+
+# --- Admin & Backend ---
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /wp-json/
+Disallow: /wp-content/plugins/
+Disallow: /wp-content/themes/
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /private/
+
+# --- Non-SEO Pages ---
+Disallow: /privacy
+Disallow: /terms
+Disallow: /cancellation-refund-policy
+Disallow: /careers
+
+# --- Query Parameters & Tracking URLs ---
+Disallow: /?s=
+Disallow: /search?
+Disallow: /*?*utm_source=
+Disallow: /*?*utm_medium=
+Disallow: /*?*utm_campaign=
+Disallow: /*?*ref=
+Disallow: /*?*preview=
+Disallow: /*?*replytocom=
+
+
+# ============================================================
+# SECTION 5: SITEMAPS
+# ============================================================
+
+Sitemap: https://ecomgrow.in/sitemap_index.xml
+Sitemap: https://ecomgrow.in/sitemap.xml
+Sitemap: https://ecomgrow.in/sitemap-pages.xml
+Sitemap: https://ecomgrow.in/sitemap-blogs.xml
+Sitemap: https://ecomgrow.in/sitemap-services.xml
